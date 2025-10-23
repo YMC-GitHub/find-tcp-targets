@@ -7,6 +7,8 @@
 *.html linguist-detectable=false
 *.js linguist-detectable=false
 *.css linguist-detectable=false
+*.asp linguist-detectable=false
+*.txt linguist-detectable=false
 # s: set *.js and other as js file for js project
 
 # refer:
